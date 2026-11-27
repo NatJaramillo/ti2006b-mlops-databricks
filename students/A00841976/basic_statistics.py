@@ -124,7 +124,7 @@ display(spark.table(SUMMARY_TABLE).orderBy("run_ts", ascending=False))
 # COMMAND ----------
 
 # MAGIC %md
-# MAGIC ## 5. Conclusiones
+# MAGIC ## 5. Conclusiones (revisado desde GitHub)
 # MAGIC
 # MAGIC - **Filas:** 200 crudas, 1 monto faltante excluido, **199 analizadas** (Online 99 + Store 100 = 199).
 # MAGIC - **Estadísticas globales:** media **37.61**, mediana **32.06**, desviación estándar muestral **23.12**, mínimo **9.21**, Q1 **22.31**, Q3 **45.72**, máximo **190.25**.
